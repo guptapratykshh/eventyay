@@ -1,0 +1,17 @@
+{
+  "column": "Member Since   (GMT-4)",
+  "rows": {
+    "winter": {
+      "source": "2026-01-15T12:00:00+00:00",
+      "local": "Jan 15, 2026, 7:00 AM",
+      "tooltip": "Thu Jan 15 2026 07:00:00 GMT-0500 (Eastern Standard Time)"
+    },
+    "summer": {
+      "source": "2026-07-15T12:00:00+00:00",
+      "local": "Jul 15, 2026, 8:00 AM",
+      "tooltip": "Wed Jul 15 2026 08:00:00 GMT-0400 (Eastern Daylight Time)"
+    }
+  },
+  "januaryColumn": "Member Since   (GMT-5)",
+  "summerUnderJanuaryHeader": "Jul 15, 2026, 8:00 AM"
+}

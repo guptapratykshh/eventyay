@@ -1,0 +1,23 @@
+{
+  "before": [
+    [
+      "简体中文",
+      true
+    ],
+    [
+      "繁體中文",
+      false
+    ]
+  ],
+  "query": "?language=zh-hans",
+  "after": [
+    [
+      "简体中文",
+      true
+    ],
+    [
+      "繁體中文",
+      true
+    ]
+  ]
+}

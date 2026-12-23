@@ -1,0 +1,23 @@
+{
+  "before": [
+    [
+      "101",
+      true
+    ],
+    [
+      "Main Hall",
+      false
+    ]
+  ],
+  "query": "?room=101",
+  "after": [
+    [
+      "101",
+      true
+    ],
+    [
+      "Main Hall",
+      true
+    ]
+  ]
+}

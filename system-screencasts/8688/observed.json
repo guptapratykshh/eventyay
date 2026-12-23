@@ -1,0 +1,12 @@
+{
+  "publicResources": [
+    "Workshop notes\nExternal Link",
+    "Workshop slides\nExternal Link"
+  ],
+  "httpStatus": 200,
+  "xml": {
+    "title": "Opening workshop",
+    "links": 0,
+    "attachments": 0
+  }
+}

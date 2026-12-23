@@ -1,0 +1,7 @@
+{
+  "firstResponse": 200,
+  "secondResponse": 200,
+  "newest": "Room B",
+  "stale": "Room A",
+  "draft": "Room B"
+}
