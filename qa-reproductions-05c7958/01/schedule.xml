@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+
+
+<!-- Made with love by eventyay vfixture. -->
+<schedule>
+    <generator name="eventyay" version="fixture" />
+    <version>1</version>
+    <conference>
+        <title>Workshop day</title>
+        <acronym>demo</acronym>
+        <start>2026-12-23T10:00:00+00:00</start>
+        <end>2026-12-23T10:00:00+00:00</end>
+        <days>1</days>
+        <timeslot_duration>00:05</timeslot_duration>
+        <base_url>https://example.org/</base_url>
+        
+        <time_zone_name>UTC</time_zone_name>
+        
+        
+    </conference>
+    <day index='1' date='2026-12-23' start='2026-12-23T10:00:00+00:00' end='2026-12-23T10:00:00+00:00'>
+        <room name='Hall' guid='A'>
+            <event guid='11111111-1111-4111-8111-111111111111' id='5'>
+                <room>Hall</room>
+                <title>Workshop</title>
+                <subtitle></subtitle>
+                <type></type>
+                <date>2026-12-23T10:00:00+00:00</date>
+                <start>10:00</start>
+                <duration>00:30</duration>
+                <abstract></abstract>
+                <slug></slug>
+                <track></track>
+                
+                <persons>
+                    
+                </persons>
+                
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url></url>
+                <feedback_url></feedback_url>
+            </event>
+            
+        </room>
+        
+    </day>
+    
+</schedule>
