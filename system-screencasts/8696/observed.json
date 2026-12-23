@@ -1,0 +1,34 @@
+{
+  "utc": [
+    {
+      "title": "Opening session",
+      "time": "5:00",
+      "row": "slice-11-01-05-00 / slice-11-01-05-30",
+      "top": 419.34375,
+      "left": 115
+    },
+    {
+      "title": "Closing session",
+      "time": "6:00",
+      "row": "slice-11-01-06-00 / slice-11-01-06-30",
+      "top": 587.34375,
+      "left": 115
+    }
+  ],
+  "newYork": [
+    {
+      "title": "Opening session",
+      "time": "1:00",
+      "row": "slice-11-01-01-00 / slice-11-01-01-30",
+      "top": 419.34375,
+      "left": 115
+    },
+    {
+      "title": "Closing session",
+      "time": "1:00",
+      "row": "slice-11-01-01-00 / slice-11-01-01-30",
+      "top": 419.34375,
+      "left": 115
+    }
+  ]
+}

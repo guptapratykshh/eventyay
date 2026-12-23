@@ -1,0 +1,28 @@
+{
+  "settings": [
+    {
+      "name": "date_from_0",
+      "value": "2026-07-06"
+    },
+    {
+      "name": "date_from_1",
+      "value": "15:00"
+    },
+    {
+      "name": "date_to_0",
+      "value": "2026-07-08"
+    },
+    {
+      "name": "date_to_1",
+      "value": "11:00"
+    },
+    {
+      "name": "settings-show_date_to",
+      "value": "on"
+    }
+  ],
+  "headings": [
+    "2026-07-06",
+    "2026-07-07"
+  ]
+}
